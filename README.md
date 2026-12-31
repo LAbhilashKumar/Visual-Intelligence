@@ -55,7 +55,7 @@ Developed as part of an M.Sc. academic project.
 The Visual Intelligence system follows a modular architecture integrating computer vision, multi-object tracking, machine learning, database management, and natural-language interaction.
 
 ```mermaid
-flowchart TD
+<!-- flowchart TD
     A["Video Input<br/>Live Camera / Video Stream"]
     B["YOLOv8<br/>Human Detection"]
     C["DeepSORT<br/>Multi-Object Tracking"]
@@ -79,8 +79,9 @@ flowchart TD
     G --> H
     H <--> I
     J --> I
-    I --> K
+    I --> K -->
 ```
+<img width="866" height="1936" alt="image" src="https://github.com/user-attachments/assets/ec4e11b9-8946-4f94-be82-ccbba2009553" />
 
 
 ## Installation and Execution
