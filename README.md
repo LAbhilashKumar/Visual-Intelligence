@@ -17,10 +17,6 @@ Unlike traditional surveillance systems that simply record video, this system ex
 - **Event-Based Memory:** Stores detected events and associated information in MySQL.
 - **Natural-Language Interaction:** Uses Ollama to query and retrieve information from stored surveillance events.
 
-## System Architecture
-
-Video Input → YOLOv8 Detection → DeepSORT Tracking → Feature Engineering → Behavioral Analysis → Database Storage → Natural-Language Query Interface
-
 ## Technologies Used
 
 | Category | Technologies |
@@ -64,8 +60,7 @@ flowchart TD
     B["YOLOv8<br/>Human Detection"]
     C["DeepSORT<br/>Multi-Object Tracking"]
     D["Feature Engineering<br/>Trajectory, Speed, Direction,<br/>Visible Time"]
-    
-    E["Random Forest<br/>Behavioral State Prediction"]
+
     F["Isolation Forest<br/>Anomaly Detection"]
     
     G["Event Processing<br/>Prediction & Event Information"]
@@ -79,7 +74,7 @@ flowchart TD
     C --> D
     D --> E
     D --> F
-    E --> G
+   
     F --> G
     G --> H
     H <--> I
