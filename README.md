@@ -1,7 +1,6 @@
 # Visual-Intelligence
 <!-- An intelligent surveillance system with real-time human tracking, behavioral state estimation, anomaly detection and event-based memory. -->
 
-# Visual Intelligence
 ### A Surveillance System with Visual Understanding and Memory
 
 Visual Intelligence is an AI-powered intelligent surveillance system designed to perform real-time human detection, multi-object tracking, behavioral state estimation, anomaly detection, and event-based memory.
