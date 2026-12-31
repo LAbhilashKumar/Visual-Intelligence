@@ -113,10 +113,6 @@ Alternatively, download the repository as a ZIP file from GitHub.
 
 Install the required Python packages:
 
-```bash
-pip install -r requirements.txt
-```
-
 ### 3. Configure the Database
 
 - Start your MySQL server.
